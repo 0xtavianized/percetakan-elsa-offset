@@ -1,0 +1,30 @@
+# Ignore the environment file
+.env
+
+# Ignore the compiled files
+*.log
+*.cache
+
+# Ignore the vendor directory
+/vendor/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.idea/
+.vscode/
+
+# Ignore node modules if using Node.js
+node_modules/
+
+# Ignore test results
+/tests/_output/
+tests
+
+public/dist/desain
+public/dist/img
+
+app/Helper/midtrans_helper.php
+writable

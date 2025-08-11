@@ -1,0 +1,12 @@
+<?php
+
+use Midtrans\Config;
+
+function midtrans_config()
+{
+    Config::$serverKey = '';
+    Config::$clientKey = '';
+    Config::$isProduction = true;
+    Config::$isSanitized = true;
+    Config::$is3ds = true;
+}
